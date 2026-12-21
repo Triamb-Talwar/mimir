@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "mimir": { "command": "python3", "args": ["/home/pi/mimir/brain/mimir_mcp.py"] }
+  }
+}

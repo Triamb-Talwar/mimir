@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "provider": {
+    "openrouter": {
+      "options": {
+        "provider": {
+          "sort": "price"
+        }
+      }
+    }
+  },
+  "mcp": {
+    "mimir": {
+      "type": "local",
+      "command": ["python3", "/home/pi/mimir/brain/mimir_mcp.py"],
+      "enabled": true
+    }
+  },
+  "permission": {
+    "mimir_*": "allow"
+  },
+  "instructions": [
+    "SELF.md",
+    "MEMORY.md"
+  ],
+  "compaction": {
+    "auto": true,
+    "prune": true
+  }
+}

@@ -1,0 +1,11 @@
+fastapi>=0.111
+uvicorn[standard]>=0.30
+httpx>=0.27
+discord.py>=2.7
+# discord.py allows aiohttp 3.7, which imports `cgi` and dies on Python 3.13;
+# piwheels on the Pi happily resolves to it.
+aiohttp>=3.10
+pytest>=8
+pytest-asyncio>=0.23
+openpyxl>=3.1  # files.py: reads the spreadsheets he sends
+yt-dlp  # video.py: downloads what he links (never with his logins)

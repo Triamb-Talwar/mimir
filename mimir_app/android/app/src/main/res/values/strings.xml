@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mimir</string>
+    <string name="accessibility_service_description">Mimir watches which app is open so it can enforce your study quotas.</string>
+    <string name="operator_accessibility_service_description">Mimir can read and tap visible controls only when you explicitly ask it to operate your phone.</string>
+</resources>

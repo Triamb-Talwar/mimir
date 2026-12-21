@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//home/pi/mimir/gateway/.env)",
+      "Read(//home/pi/mimir/brain/.env)",
+      "Read(//home/pi/mimir/gateway/data/**)",
+      "Read(//home/pi/.ssh/**)",
+      "Read(//home/pi/.claude/.credentials.json)",
+      "Read(//home/pi/.config/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "filesystem": {
+      "allowWrite": [
+        "/home/pi/mimir/brain/files"
+      ],
+      "denyRead": [
+        "/home/pi/mimir/gateway/.env",
+        "/home/pi/mimir/brain/.env",
+        "/home/pi/mimir/gateway/data",
+        "/home/pi/.ssh",
+        "/home/pi/.claude/.credentials.json",
+        "/home/pi/.config"
+      ]
+    }
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /home/pi/mimir/brain/verify_hook.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

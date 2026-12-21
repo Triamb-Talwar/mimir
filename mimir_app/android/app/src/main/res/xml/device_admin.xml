@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mimir as device owner: no special admin policies needed; the powers come
+     from being device owner (see DeviceOwner.kt). -->
+<device-admin>
+    <uses-policies />
+</device-admin>
